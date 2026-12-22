@@ -84,6 +84,25 @@ const Footer: React.FC = () => {
           © {currentYear} {SITE.copyrightHolder}. All Rights Reserved. {SITE.legalName} is a US
           501(c)(3) non-profit organization.
         </p>
+        <p className="mt-2">
+          Supported by{' '}
+          <a
+            href="https://freeforcharity.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-white"
+          >
+            Free For Charity
+          </a>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-soulcap.org#manage-this-site"
+            rel="noopener"
+            className="underline hover:text-white"
+          >
+            Manage this site
+          </a>
+        </p>
       </div>
     </footer>
   )
